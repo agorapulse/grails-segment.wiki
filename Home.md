@@ -1,2 +1,1 @@
-Hi,
-<h1>gnux</h1> was here
+gradle-asset-pipeline-cdn
